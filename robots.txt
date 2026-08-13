@@ -1,8 +1,0 @@
-# ── Robots.txt for Portfolio ──
-User-agent: *
-Allow: /
-Disallow: /assets/
-Disallow: /css/
-Disallow: /js/
-
-Sitemap: https://yourdomain.com/sitemap.xml
