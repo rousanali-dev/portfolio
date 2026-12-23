@@ -1,7 +1,7 @@
 # Rousan Ali – AI/ML Engineer Portfolio
 
 [![Website](https://img.shields.io/badge/Website-Live-blue?style=for-the-badge&logo=vercel)]( https://rainbow-monstera-9e7fd4.netlify.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/89184)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/rousanali-dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/rousanali)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
@@ -15,7 +15,6 @@ A **modern, responsive, and high-performance** professional portfolio showcasing
 
 ### Key Highlights
 
--  **Excellent Core Web Vitals** – LCP: 0.96s, CLS: 0.00, INP: 8ms
 -  **Fully Responsive** – Works on all devices
 -  **Glass-morphism UI** – Modern, clean design
 -  **Optimized Performance** – 60 FPS animations
@@ -36,7 +35,6 @@ A **modern, responsive, and high-performance** professional portfolio showcasing
 | **Work Experience** | Professional journey with key achievements |
 | **Certifications** | Professional certifications |
 | **Education** | Academic background |
-| **Testimonials** | Client/manager recommendations |
 | **Contact** | Easy way to connect |
 
 ### Interactive Elements
@@ -177,6 +175,6 @@ Email: rousan.ali.it@gmail.com
 
 LinkedIn: linkedin.com/in/rousanali
 
-GitHub: github.com/89184
+GitHub: github.com/rousanali-dev
 
 
